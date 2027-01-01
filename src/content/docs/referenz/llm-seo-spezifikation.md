@@ -1,5 +1,5 @@
 ---
-title: "LLM SEO Spezifikation: Kanonische Begriffe und Crawler-Signale"
+title: "LLM SEO Spezifikation: Begriffe und Signale"
 description: "Kanonische Spezifikation zu LLM SEO: Abgrenzung zu SEO, GEO und AEO, offizielle Crawler-Klassen, RFC 9309, Schema.org und Roh-HTML-Anforderungen."
 lastUpdated: 2027-01-01
 ---
