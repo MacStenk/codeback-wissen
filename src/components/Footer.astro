@@ -9,6 +9,45 @@ import Default from '@astrojs/starlight/components/Footer.astro';
 
 <Default {...Astro.props}><slot /></Default>
 
+<aside class="cb-cta-box" aria-labelledby="cb-cta-heading">
+  <p id="cb-cta-heading" class="cb-cta-kicker">Direkt prüfen statt raten</p>
+  <p class="cb-cta-text">
+    Teste deine eigene Website kostenlos auf KI-Lesbarkeit und Sichtbarkeit oder lass Struktur, Schema und Technik gezielt aufsetzen.
+  </p>
+  <div class="cb-cta-actions">
+    <a
+      href="https://codeback.de/llm-checker/"
+      class="cb-cta-pill cb-cta-pill-primary"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      LLM-Checker (kostenlos)
+    </a>
+    <a
+      href="https://codeback.de/geo-audit/"
+      class="cb-cta-pill"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      GEO-Audit-Baukasten
+    </a>
+    <a
+      href="https://codeback.de/llm-optimierung/angebot/"
+      class="cb-cta-pill"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Umsetzung &amp; Angebot
+    </a>
+  </div>
+  <p class="cb-cta-meta">
+    Eigene Frage oder Partner-Idee?
+    <a href="https://dialog.stevennoack.de/f/partner" target="_blank" rel="noopener noreferrer">Partner anfragen</a>
+    <span class="cb-divider" aria-hidden="true">·</span>
+    <a href="https://dialog.stevennoack.de/" target="_blank" rel="noopener noreferrer">Direkter Dialog</a>
+  </p>
+</aside>
+
 <footer class="cb-footer">
   <div class="cb-footer-content">
     <div class="cb-footer-links">
@@ -23,6 +62,89 @@ import Default from '@astrojs/starlight/components/Footer.astro';
 </footer>
 
 <style>
+  .cb-cta-box {
+    margin-top: 2.5rem;
+    padding: 1.5rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.75rem;
+    background: var(--sl-color-bg-nav);
+    color: var(--sl-color-text);
+  }
+
+  .cb-cta-kicker {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--sl-color-text);
+  }
+
+  .cb-cta-text {
+    margin: 0 0 1rem;
+    font-size: 0.925rem;
+    line-height: 1.55;
+    color: var(--sl-color-gray-2);
+  }
+
+  .cb-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.625rem;
+    align-items: center;
+  }
+
+  .cb-cta-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5rem 0.95rem;
+    border-radius: 9999px;
+    border: 1px solid var(--sl-color-gray-4);
+    background: var(--sl-color-bg);
+    color: var(--sl-color-text);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+  }
+
+  .cb-cta-pill:hover {
+    border-color: var(--sl-color-accent);
+    color: var(--sl-color-text-accent);
+  }
+
+  .cb-cta-pill-primary {
+    border-color: var(--sl-color-accent-high);
+    background: var(--sl-color-accent-high);
+    color: var(--sl-color-text-invert);
+  }
+
+  .cb-cta-pill-primary:hover {
+    border-color: var(--sl-color-accent);
+    background: var(--sl-color-accent);
+    color: var(--sl-color-text-invert);
+  }
+
+  .cb-cta-meta {
+    margin: 1rem 0 0;
+    font-size: 0.825rem;
+    color: var(--sl-color-gray-3);
+  }
+
+  .cb-cta-meta a {
+    color: var(--sl-color-text-accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .cb-cta-meta a:hover {
+    opacity: 0.85;
+  }
+
+  @media (max-width: 640px) {
+    .cb-cta-box {
+      padding: 1.25rem;
+    }
+  }
+
   .cb-footer {
     margin-top: 2rem;
     padding: 1.5rem 0;
